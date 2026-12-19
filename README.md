@@ -22,4 +22,4 @@ One file per package, `recipes/<name>.recipe`, `key=value` per line, `#` for com
 
 Get the hash from the upstream's published checksum or signature, not from your own download.
 
-Meson, Make, and Autotools builds install into Thorium's staging directory. A `wheel` recipe uses `python3 -m pip install` to build and stage a Python package from its extracted source tree; Python and pip must be available in the build environment.
+Meson, Make, and Autotools builds install into Thorium's staging directory. A `wheel` recipe uses `python3 -m pip install` to build and stage a Python package from its extracted source tree; Python, pip, and the package's build backend must be available in the build environment. Meson recipes need Meson and Ninja.
