@@ -15,6 +15,11 @@ One file per package, `recipes/<name>.recipe`, `key=value` per line, `#` for com
 | `source` | upstream tarball URL (HTTPS preferred) |
 | `sha256` | SHA-256 of that tarball, 64 lowercase hex characters |
 | `deps` | space-separated package names that must be installed first |
-| `configure` | arguments passed to `./configure` |
+| `type` | build type: `autotools` (default), `meson`, `make`, or `wheel` |
+| `configure` | arguments passed to `./configure` for Autotools recipes |
+| `meson_options` | extra arguments passed to `meson setup` |
+| `make_args` | extra arguments passed to `make` and `make install` |
 
 Get the hash from the upstream's published checksum or signature, not from your own download.
+
+Meson, Make, and Autotools builds install into Thorium's staging directory. A `wheel` recipe uses `python3 -m pip install` to build and stage a Python package from its extracted source tree; Python and pip must be available in the build environment.
