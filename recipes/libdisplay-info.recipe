@@ -1,0 +1,7 @@
+name=libdisplay-info
+version=0.4.0
+source=https://gitlab.freedesktop.org/emersion/libdisplay-info/-/archive/0.4.0/libdisplay-info-0.4.0.tar.gz
+sha256=ac3da5d6580ccb4e52a3c0b166b490983677a5359f1f484c01f8386f94e16d29
+deps=
+meson_options=-Dtests=disabled -Ddocs=disabled
+type=meson
