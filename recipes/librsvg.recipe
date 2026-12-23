@@ -1,0 +1,7 @@
+name=librsvg
+version=2.59.2
+source=https://download.gnome.org/sources/librsvg/2.59/librsvg-2.59.2.tar.xz
+sha256=ecd293fb0cc338c170171bbc7bcfbea6725d041c95f31385dc935409933e4597
+deps=cairo pango glib harfbuzz freetype fontconfig libxml2 libffi
+meson_options=-Dintrospection=disabled -Dpixbuf=disabled -Dpixbuf-loader=disabled -Ddocs=disabled -Dvala=disabled -Dtests=false -Davif=disabled
+type=meson

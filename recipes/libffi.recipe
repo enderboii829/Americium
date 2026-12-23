@@ -1,0 +1,6 @@
+name=libffi
+version=3.4.8
+source=https://github.com/libffi/libffi/releases/download/v3.4.8/libffi-3.4.8.tar.gz
+sha256=8b3793fcbe1914021fe7bcb7eea608f017fab9c0fd703ef19a9798e07a750c61
+deps=
+configure=--prefix=/usr --disable-static --disable-docs

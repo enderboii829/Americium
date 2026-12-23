@@ -1,0 +1,7 @@
+name=pango
+version=1.56.1
+source=https://download.gnome.org/sources/pango/1.56/pango-1.56.1.tar.xz
+sha256=426be66460c98b8378573e7f6b0b2ab450f6bb6d2ec7cecc33ae81178f246480
+deps=glib cairo freetype fontconfig harfbuzz fribidi
+meson_options=-Ddocumentation=false -Dman-pages=false -Dintrospection=disabled -Dbuild-testsuite=false -Dbuild-examples=false -Dcairo=enabled -Dfreetype=enabled -Dfontconfig=enabled
+type=meson

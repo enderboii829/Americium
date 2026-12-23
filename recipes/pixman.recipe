@@ -1,0 +1,7 @@
+name=pixman
+version=0.46.0
+source=https://cairographics.org/releases/pixman-0.46.0.tar.gz
+sha256=02d9ff7b8458ef61731c3d355f854bbf461fd0a4d3563c51f1c1c7b00638050d
+deps=
+meson_options=-Dtests=disabled -Ddemos=disabled -Dgtk=disabled -Dlibpng=disabled
+type=meson

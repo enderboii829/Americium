@@ -1,0 +1,7 @@
+name=cairo
+version=1.18.2
+source=https://cairographics.org/releases/cairo-1.18.2.tar.xz
+sha256=a62b9bb42425e844cc3d6ddde043ff39dbabedd1542eba57a2eb79f85889d45a
+deps=pixman libpng freetype fontconfig
+meson_options=-Dtests=disabled -Dgtk_doc=false -Dglib=enabled -Dxlib=disabled -Dxcb=disabled -Dquartz=disabled -Dsymbol-lookup=disabled -Dtee=disabled
+type=meson

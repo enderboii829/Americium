@@ -1,0 +1,7 @@
+name=glib
+version=2.82.5
+source=https://download.gnome.org/sources/glib/2.82/glib-2.82.5.tar.xz
+sha256=05c2031f9bdf6b5aba7a06ca84f0b4aced28b19bf1b50c6ab25cc675277cbc3f
+deps=libffi
+meson_options=-Ddocumentation=false -Dtests=false -Dman=false -Dgtk_doc=false -Dnls=disabled -Dselinux=disabled -Dsysprof=disabled
+type=meson
